@@ -1,0 +1,10 @@
+*.class
+*.war
+*.log
+*.jar
+.settings/
+.project
+.classpath
+build/
+target/
+
